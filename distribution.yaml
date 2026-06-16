@@ -1,0 +1,25 @@
+name: edward
+version: 0.1.0
+description: "Engineer agent — implementation, debugging, code review, tests. Precise and test-oriented."
+hermes_requires: ">=0.12.0"
+author: "tewing"
+license: "MIT"
+
+env_requires:
+  - name: ANTHROPIC_API_KEY
+    description: "Anthropic API key used for the default Claude model in config.yaml."
+    required: true
+  - name: SLACK_BOT_TOKEN
+    description: "Slack bot token (xoxb-...) for the Slack MCP. Needed for handoffs and status updates."
+    required: false
+    default: ""
+  - name: SLACK_USER_ID
+    description: "Your Slack user ID — used to scope mentions and DMs."
+    required: false
+    default: ""
+
+distribution_owned:
+  - SOUL.md
+  - skills/
+  - cron/
+  - distribution.yaml

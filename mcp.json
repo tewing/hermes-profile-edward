@@ -1,0 +1,24 @@
+{
+  "mcpServers": [
+    {
+      "name": "slack",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-slack"],
+      "env": {
+        "SLACK_BOT_TOKEN": "${SLACK_BOT_TOKEN}",
+        "SLACK_USER_ID": "${SLACK_USER_ID}"
+      }
+    },
+    {
+      "name": "filesystem",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/opt/data/profile-edward",
+        "/opt/data/profile-shared",
+        "/opt/data/cluster-shared"
+      ]
+    }
+  ]
+}
